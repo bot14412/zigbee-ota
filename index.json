@@ -1,0 +1,22 @@
+[
+    {
+        "fileName": "127F-0001-01000000-NCRL-CA01.zigbee",
+        "fileVersion": 16777216,
+        "fileSize": 403886,
+        "url": "https://raw.githubusercontent.com/bot14412/zigbee-ota/main/images/127F-0001-01000000-NCRL-CA01.zigbee",
+        "imageType": 1,
+        "manufacturerCode": 4735,
+        "sha512": "d6435b8016cc2c3fba6457284a2405ca78f15dbd7fcb5ddc890243e37381c4ffaa9e688e335503a30f4b9907592adc2108afa54ad37d29095b3a1a01931e8426",
+        "otaHeaderString": "NCRL-CA01"
+    },
+    {
+        "fileName": "127F-0002-01000000-NCRL-FL01.zigbee",
+        "fileVersion": 16777216,
+        "fileSize": 404146,
+        "url": "https://raw.githubusercontent.com/bot14412/zigbee-ota/main/images/127F-0002-01000000-NCRL-FL01.zigbee",
+        "imageType": 2,
+        "manufacturerCode": 4735,
+        "sha512": "2e7b85aabb3a5a2d9a1f6ded8d55818625a7fa769c3ca46fddc5b7714b7cd8f287e5f30eb80a3e5b4f06b785e323eedbc7ece836b98b312aca793d092a2b3928",
+        "otaHeaderString": "NCRL-FL01"
+    }
+]
